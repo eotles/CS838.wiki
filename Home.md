@@ -7,4 +7,8 @@ Members: Taylor J., Haixiang L., Erkin O.
 TCGA
 CCLE
 
-# Work
+# Project Plan
+3/3/15
+Taylor: Find source data
+Haixang: Database ground work
+Erkin: Work on Parser
