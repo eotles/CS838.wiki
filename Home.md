@@ -49,6 +49,8 @@ RNA Seq vs Microarray
 TCGA (RNA) - CCLE
 may want to use old TCGA data to remove batch variation
 
+Prior Art: Reread Ovarian paper & CCLE paper
+
 ## 3/3/15  
 Taylor: Find source data  
 Haixang: Database ground work  
