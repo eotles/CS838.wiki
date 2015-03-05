@@ -8,6 +8,10 @@ TCGA
 CCLE
 
 # Project Plan
+## 3/5/15 Meeting with Professor Gitter
+
+
+
 ## 3/3/15  
 Taylor: Find source data  
 Haixang: Database ground work  
