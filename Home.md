@@ -45,6 +45,9 @@ expression data (clinical annotations from TCGA - varies from wg to wg, age, fu 
 good automated ways to deal with TCGA - if we don't need everything we can just download the files
 CCLE - has matrix on genes by cell lines - supplementary website (gct files, gives annotations)
 
+RNA Seq vs Microarray
+TCGA (RNA) - CCLE
+may want to use old TCGA data to remove batch variation
 
 ## 3/3/15  
 Taylor: Find source data  
