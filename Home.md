@@ -51,6 +51,8 @@ may want to use old TCGA data to remove batch variation
 
 Prior Art: Reread Ovarian paper & CCLE paper
 
+Older paper that tries to remove batch effects from samples (could be preprocessing steps)
+
 ## 3/3/15  
 Taylor: Find source data  
 Haixang: Database ground work  
