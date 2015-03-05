@@ -9,7 +9,41 @@ CCLE
 
 # Project Plan
 ## 3/5/15 Meeting with Professor Gitter
+Similar to ovarian cancer (primary tumor and cell line)
+Hierarchical clustering
+Biological: looking at different types of primary tumor samples
+    Prostate vs. Ovarian (may be similar)
+Taking stuff from TCGA & CCLE
 
+End Result:
+What clusters together (e.g. prostate, breast, ovarian both cell lines & tumor) - biological insight into the relevancy between cell lines & tumors.
+
+CCLE painted a rosy picture
+Cell line vs liquid tumors - massive PCA on tumor & cell line
+
+No right way to cluster:
+different pipelines give different answers
+one path may not tell the whole story
+
+Choice of clustering algorithm
+CCLE joint normalization
+Ovarian paper did preprocessing separately
+variation from baseline (e.g. TCGA gives variation from adjacent normal samples - differential expression, or other data sets that show what normal ovarian tissue looks like)
+Show common preprep steps and how they affect the results.  Simple reasonable steps may have huge ramifications down the line.
+
+Consistency: conclusive biological answer!
+Inconsistency: different answers different pipelines - research community needs to rethink approach.
+
+Practical Issues
+Smaller number of analyses - to get to full conclusions
+*Think about what specifically we will try
+Normalization step (based on normal tissues, subtype specific corrections, etc.)
+
+Getting Data:
+TCGA & CCLE data
+expression data (clinical annotations from TCGA - varies from wg to wg, age, fu status (survival, remission, etc))
+good automated ways to deal with TCGA - if we don't need everything we can just download the files
+CCLE - has matrix on genes by cell lines - supplementary website (gct files, gives annotations)
 
 
 ## 3/3/15  
