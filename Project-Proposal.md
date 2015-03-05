@@ -1,5 +1,5 @@
 #Group members
-Taylor Jaraczewski, Haixinag Liu, Erkin Otles
+Taylor Jaraczewski, Haixiang Liu, Erkin Otles
 #Abstract 
 Describe the problem you will solve, its biological motivation, and the anticipated benefits of the approach you propose.
 #Methods
