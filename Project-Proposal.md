@@ -22,5 +22,5 @@ Identify 2 or 3 related methods. For each, provide a 1 sentence summary of how y
 Each of the members will implement one method and the results will be compared and analyzed.</p>
 How will you ensure all group members contribute equally to the project?
 #References
-[1] Barretina, Jordi, et al. "The Cancer Cell Line Encyclopedia enables predictive modelling of anticancer drug sensitivity." Nature 483.7391 (2012): 603-607.
+[1] Barretina, Jordi, et al. "The Cancer Cell Line Encyclopedia enables predictive modelling of anticancer drug sensitivity." Nature 483.7391 (2012): 603-607.</p>
 [2] Domcke, Silvia, et al. "Evaluating cell lines as tumour models by comparison of genomic profiles." Nature communications 4 (2013).
