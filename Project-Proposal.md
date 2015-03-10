@@ -17,7 +17,9 @@ EM Clustering
 #Anticipated results
 After running the different algorithms presented in the methods section each will be assessed by looking at the clustering output. Upon looking at this initial output, the algorithms will be perturbed by changing individual assumptions made within each.  In changing certain assumptions it is expected that certain algorithms may have a difference in the clustered output. Two primary questions will be asked: 1) is the clustered output, and transitively, the efficacy of cell lines dependent on the specific pipeline used and 2) can the output of certain pipelines be modulated by changing some of the assumptions. 
 #Related work
-Identify 2 or 3 related methods. For each, provide a 1 sentence summary of how your proposed approach differs.
+<p> In [1], CCLE is used to predicting drug sensitivity.</p>
+<p> In [2], TCGA, CCLE and HGSOC data are combined in a clustering algorithm to comparing cell line gene profile with the cancer cell gene profile. </p>
+<p> [4] reports the analysis of 489 clinically annotated stage-II–IV HGS-OvCa samples and corresponding normal DNA using several analysis method.</p>
 #Division of labor
 <p>Each of the members will implement one method and the results will be compared and analyzed.</p>
 How will you ensure all group members contribute equally to the project?
