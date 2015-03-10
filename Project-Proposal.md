@@ -9,5 +9,6 @@ After running the different algorithms presented in the methods section each wil
 #Related work
 Identify 2 or 3 related methods. For each, provide a 1 sentence summary of how your proposed approach differs.
 #Division of labor
+Each of the members will implement one method and the results will be compared and analyzed.
 How will you ensure all group members contribute equally to the project?
 #References
