@@ -19,10 +19,10 @@ After running the different algorithms presented in the methods section each wil
 #Related work
 Identify 2 or 3 related methods. For each, provide a 1 sentence summary of how your proposed approach differs.
 #Division of labor
-Each of the members will implement one method and the results will be compared and analyzed.</p>
+<p>Each of the members will implement one method and the results will be compared and analyzed.</p>
 How will you ensure all group members contribute equally to the project?
 #References
-[1] Barretina, Jordi, et al. "The Cancer Cell Line Encyclopedia enables predictive modelling of anticancer drug sensitivity." Nature 483.7391 (2012): 603-607.</p>
-[2] Domcke, Silvia, et al. "Evaluating cell lines as tumour models by comparison of genomic profiles." Nature communications 4 (2013).</p>
-[3] Leek, Jeffrey T., et al. "The sva package for removing batch effects and other unwanted variation in high-throughput experiments." Bioinformatics 28.6 (2012): 882-883.</p>
-[4] Cancer Genome Atlas Research Network. "Integrated genomic analyses of ovarian carcinoma." Nature 474.7353 (2011): 609-615.
+<p>[1] Barretina, Jordi, et al. "The Cancer Cell Line Encyclopedia enables predictive modelling of anticancer drug sensitivity." Nature 483.7391 (2012): 603-607.</p>
+<p>[2] Domcke, Silvia, et al. "Evaluating cell lines as tumour models by comparison of genomic profiles." Nature communications 4 (2013).</p>
+<p>[3] Leek, Jeffrey T., et al. "The sva package for removing batch effects and other unwanted variation in high-throughput experiments." Bioinformatics 28.6 (2012): 882-883.</p>
+<p>[4] Cancer Genome Atlas Research Network. "Integrated genomic analyses of ovarian carcinoma." Nature 474.7353 (2011): 609-615.</p>
