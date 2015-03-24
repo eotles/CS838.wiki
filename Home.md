@@ -8,6 +8,20 @@ TCGA
 CCLE
 
 # Project Plan
+## 3/24/15
+TCGA vs. CCLE
+Prostate & Ovarian
+Clustering based on samples
+RNA Ex: TCGA http://firebrowse.org/?cohort=PRAD&download_dialog=true
+Rows - (ID, Genes...)
+Columns - sample 
+
+TODO:
+Erkin parse (friday)
+CCLE (Taylor)
+Meet between Tues-Thurs spring break
+
+
 ## 3/5/15 Meeting with Professor Gitter
 Similar to ovarian cancer (primary tumor and cell line)
 Hierarchical clustering
