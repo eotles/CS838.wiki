@@ -8,6 +8,19 @@ TCGA
 CCLE
 
 # Project Plan
+## 4/14/15  
+Moving to a different cancer type
+http://www.bioconductor.org/help/workflows/arrays/
+
+Analysis:  
+Data type versus cancer types
+could cluster on 2 clusters to see if picking 
+
+plots:
+columns for each cluster - colors for sample type cells
+weird hub plot
+
+
 ## 3/24/15
 TCGA vs. CCLE
 Prostate & Ovarian
