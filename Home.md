@@ -8,9 +8,17 @@ TCGA
 CCLE
 
 # Project Plan
-## 4/14/15  
+## 4/14/15
+  
 Moving to a different cancer type
+Taylor to pick data: ?????  
 http://www.bioconductor.org/help/workflows/arrays/
+
+Normalization:
+1) Mean centered  
+2) Unit variance  
+For each gene
+For the average of genes
 
 Analysis:  
 Data type versus cancer types
@@ -19,6 +27,9 @@ could cluster on 2 clusters to see if picking
 plots:
 columns for each cluster - colors for sample type cells
 weird hub plot
+
+Next week:
+normalized data sets
 
 
 ## 3/24/15
