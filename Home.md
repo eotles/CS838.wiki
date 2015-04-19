@@ -8,6 +8,9 @@ TCGA
 CCLE
 
 # Project Plan
+## 4/19/15  
+CCLE data transformation: http://www.bioconductor.org/packages/release/bioc/vignettes/affy/inst/doc/affy.pdf
+
 ## 4/14/15
   
 Moving to a different cancer type
